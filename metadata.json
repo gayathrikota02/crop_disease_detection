@@ -1,0 +1,45 @@
+
+{
+  "model_card": {
+    "model_name": "PlantVillage-MobilenetV3",
+    "description": "A deep learning model using MobileNetV3_Large for crop disease classification trained on the PlantVillage dataset.",
+    "model_type": "Image Classification",
+    "architecture": "MobileNetV3_Large",
+    "pretrained_on": ["ImageNet"],
+    "use_case": "Crop disease identification from leaf images",
+
+    "model_details": {
+      "version": "1.0",
+      "license": "Apache 2.0",
+      "source": "https://github.com/yourusername/plantvillage-mobilenetv3",
+      "developer": "K. Gayathri",
+      "contact": "gayathrikota0208@gmail.com"
+    },
+
+    "intended_use": {
+      "primary_use_case": "Automated identification of plant diseases for farmers and agricultural researchers",
+      "domains": ["Agriculture", "Computer Vision", "Disease Detection"],
+      "input_format": {
+        "type": "image",
+        "format": "JPG or PNG (RGB)"
+      },
+      "output_format": {
+        "type": "label",
+        "description": "Disease class name with prediction confidence"
+      }
+    },
+
+    "limitations": [
+      "Model trained only on PlantVillage dataset, may not generalize to field images",
+      "Limited to 15+ predefined disease classes",
+      "Performance might degrade on low-quality or noisy inputs"
+    ],
+
+    "training_details": {
+      "fine_tuning": true,
+      "note": "Trained using MobileNetV3_Large on the balanced subset of the PlantVillage dataset"
+    },
+
+    "last_updated": "2025-06-30"
+  }
+}
